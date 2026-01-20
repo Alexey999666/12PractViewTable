@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="_12PractViewTable.MainPage"
+             Title="Почтовые отправления">
+
+    <StackLayout>
+      
+
+        
+        <Button Text="Добавить отправление" 
+                Clicked="OnAddPackageClicked"
+                Margin="10" />
+
+       
+        <Frame Padding="10" Margin="10">
+            <StackLayout>
+                <Label x:Name="statLabel" FontSize="14" />
+            </StackLayout>
+        </Frame>
+
+       
+        <ListView x:Name="packagesListView"
+                  ItemSelected="OnPackageSelected"
+                  HasUnevenRows="True">
+
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <ViewCell>
+                        <Frame Padding="10" Margin="5">
+                            <StackLayout>
+                                <Label Text="{Binding Recipient}" 
+                                       FontSize="16" 
+                                       FontAttributes="Bold" />
+
+                                <StackLayout Orientation="Horizontal">
+                                    <Label Text="{Binding City}" FontSize="14" />
+                                    <Label Text=", " />
+                                    <Label Text="{Binding Street}" FontSize="14" />
+                                    <Label Text=" " />
+                                    <Label Text="{Binding House}" FontSize="14" />
+                                </StackLayout>
+
+                                <Label Text="{Binding Value, StringFormat='Ценность: {0:C}'}" 
+                                       FontSize="12"
+                                       TextColor="Gray" />
+                            </StackLayout>
+                        </Frame>
+                    </ViewCell>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+    </StackLayout>
+
+</ContentPage>

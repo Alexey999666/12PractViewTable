@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "12PractViewTable", "12PractViewTable\12PractViewTable.csproj", "{1494A25E-9658-463D-9154-605030C61EFB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1494A25E-9658-463D-9154-605030C61EFB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1494A25E-9658-463D-9154-605030C61EFB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1494A25E-9658-463D-9154-605030C61EFB}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{1494A25E-9658-463D-9154-605030C61EFB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1494A25E-9658-463D-9154-605030C61EFB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1494A25E-9658-463D-9154-605030C61EFB}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D8B56B32-4765-4239-A6BA-C8F81CE5AE2C}
+	EndGlobalSection
+EndGlobal

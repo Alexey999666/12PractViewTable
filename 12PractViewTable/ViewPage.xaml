@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="_12PractViewTable.ViewPage"
+             Title="ViewPage">
+    <StackLayout Padding="20" Spacing="15">
+
+        <Frame Padding="15" BackgroundColor="#F0F8FF">
+            <StackLayout Spacing="10">
+                <Label x:Name="recipientLabel" FontSize="20" FontAttributes="Bold" />
+                <BoxView HeightRequest="1" Color="Gray" />
+
+                <Label x:Name="addressLabel" FontSize="16" />
+                <Label x:Name="detailsLabel" FontSize="14" />
+                <Label x:Name="valueLabel" FontSize="16" FontAttributes="Bold" />
+                <Label x:Name="dateLabel" FontSize="12" TextColor="Gray" />
+            </StackLayout>
+        </Frame>
+
+        <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+            <Button Text="Редактировать" 
+                    Clicked="OnEditClicked"
+                    Grid.Column="0" />
+            <Button Text="Удалить" 
+                    Clicked="OnDeleteClicked"
+                    Grid.Column="1"
+                    BackgroundColor="LightCoral" />
+        </Grid>
+
+        <Button Text="Назад" 
+                Clicked="OnBackClicked"
+                Margin="0,20,0,0" />
+    </StackLayout>
+</ContentPage>

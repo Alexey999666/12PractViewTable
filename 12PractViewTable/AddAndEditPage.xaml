@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="_12PractViewTable.AddAndEditPage"
+             Title="AddAndEditPage">
+    <ScrollView>
+        <StackLayout Padding="20" Spacing="15">
+
+            <Entry x:Name="cityEntry" 
+                   Placeholder="Город *" />
+            <Entry x:Name="streetEntry" 
+                   Placeholder="Улица *" />
+
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                <Entry x:Name="houseEntry" 
+                       Placeholder="Дом *"
+                       Grid.Column="0" />
+                <Entry x:Name="apartmentEntry" 
+                       Placeholder="Квартира"
+                       Grid.Column="1" />
+            </Grid>
+
+            <Entry x:Name="recipientEntry" 
+                   Placeholder="Получатель *" />
+
+            <Entry x:Name="valueEntry" 
+                   Placeholder="Ценность *"
+                   Keyboard="Numeric" />
+
+            <Label Text="* - обязательные поля" 
+                   FontSize="12" 
+                   TextColor="Gray" />
+
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                <Button Text="Сохранить" 
+                        Clicked="OnSaveClicked"
+                        Grid.Column="0"
+                        BackgroundColor="LightGreen" />
+                <Button Text="Отмена" 
+                        Clicked="OnCancelClicked"
+                        Grid.Column="1" />
+            </Grid>
+        </StackLayout>
+    </ScrollView>
+</ContentPage>
